@@ -21,7 +21,7 @@ else:
     print("ODD")
 ```
 ## Output
-<img width="215" height="56" alt="image" src="https://github.com/user-attachments/assets/dca93fa3-076e-4e2c-a4ba-277c482c9bff" />
+<img width="215" height="56" alt="image" src="https://github.com/user-attachments/assets/dca93fa3-076e-4e2c-a4ba-277c482c9bff" /> <br>
 <img width="180" height="62" alt="image" src="https://github.com/user-attachments/assets/bfa0691b-8090-40b1-b9df-0fc302760a51" />
 
 ## Result
